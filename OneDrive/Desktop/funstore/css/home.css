@@ -1,6 +1,5 @@
+.hero {
 
-.hero{
-   
     color: #12255f;
     display: flex;
     flex-direction: column;
@@ -9,21 +8,23 @@
     padding: 50px;
     gap: 20px;
 }
-.title{
- font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
-font-weight: bold;
+
+.title {
+    font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    font-weight: bold;
     font-size: 5rem;
-    
+
 }
-.paragraph{
+
+.paragraph {
     font-family: 'Times New Roman', Times, serif;
     font-weight: bold;
 }
 
-button{
+button {
     padding: 15px 35px;
     font-size: 1.2rem;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     color: #fff;
     background-color: #ffcc00;
     border-radius: 50px;
@@ -36,7 +37,8 @@ button:hover {
     background-color: #e6b800;
     transform: scale(1.05);
 }
-#about-us {
+
+.aboutus {
     padding: 80px 50px;
     background-color: #fdfdfd;
     color: #12255f;
@@ -54,27 +56,30 @@ button:hover {
     min-width: 300px;
 }
 
-.about-text h2 {
+.about-us-title {
     font-size: 2.5rem;
     font-weight: bold;
     margin-bottom: 20px;
 }
 
-.about-text p {
+.about-text{
     font-size: 1.2rem;
     line-height: 1.8;
     margin-bottom: 25px;
 }
-.about-image {
+
+.image-container {
     flex: 1;
+    flex-wrap: wrap;
     min-width: 300px;
 }
 
-.about-image img {
+.about-image {
     width: 100%;
     border-radius: 15px;
     box-shadow: 0 8px 20px #00000033;
 }
-address{
-   text-decoration: none;
+
+address {
+    text-decoration: none;
 }

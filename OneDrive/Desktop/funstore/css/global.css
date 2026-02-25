@@ -3,6 +3,29 @@
     margin: 0;
     box-sizing: border-box;
 }
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
 html,body{
     min-height: 100%;
 }
@@ -10,7 +33,7 @@ body{
     display: flex;
     flex-direction: column;
 }
-.logo img {
+.logo{
     width: 50px;
     margin: 0 auto;
     height: auto;
@@ -35,14 +58,15 @@ nav {
     margin-top: 10px;
    text-align: center;
 }
-
-.navbar-list li a {
+.nav-links{
     color: #fff;
     text-decoration: none;
     font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 1px;
 }
 
-.navbar-list li a:hover {
+.nav-links:hover {
     text-decoration: underline;
     color: #ffcc00;
 }
@@ -84,22 +108,20 @@ footer {
     align-items: center;
     justify-content: space-between;
 }
-footer ul li a{
-    color: #fff;
-}
 
-footer img {
+
+.media-links{
     width: 30px;
     transition: transform 0.3s ease;
 
 }
-footer img:hover {
+.media-links:hover {
     transform: scale(1.5);
 }
-.footer-followus li{
+.footer-followus{
     display: inline-block;
 }
-.contact ul{
+.contact{
     list-style: none;
 }
 .footer-separator

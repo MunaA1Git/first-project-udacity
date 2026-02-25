@@ -13,7 +13,7 @@ main {
    
 }
 
-.checkout-container h1 {
+.checkout-title {
     text-align: center;
     margin-bottom: 30px;
     color: #12255f;
@@ -24,14 +24,14 @@ main {
     flex-direction: column;
 }
 
-.checkout-form label {
+.checkout-lable {
     margin-bottom: 7px;
     font-weight: bold;
     color: #000;
 }
 
-.checkout-form input,
-.checkout-form textarea {
+.checkout-input,
+.checkout-textarea {
     margin-bottom: 30px;
     padding: 15px;
     border-radius: 10px;
@@ -39,11 +39,11 @@ main {
     font-size: 14px;
 }
 
-.checkout-form textarea {
+.checkout-textarea {
     height: 100px;
 }
 
-.checkout-form button {
+button {
     padding: 15px;
     border: none;
     border-radius: 10px;
@@ -53,7 +53,7 @@ main {
     transition: 0.3s ease;
 }
 
-.checkout-form button:hover {
+button:hover {
     background-color: #e6b800;
 }
 @media (min-width: 1024px) {
@@ -64,7 +64,7 @@ main {
         margin: 70px auto;
     }
 
-    .checkout-container h1 {
+    .checkout-title {
         font-size: 28px;
     }
 }

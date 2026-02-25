@@ -1,22 +1,22 @@
-#products {
+.shopping {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 30px;
     padding: 40px;
 }
 
-#products article {
+.one-product{
     background-color: #fff;
     border-radius: 15px;
     padding: 20px;
     transition: 0.3 ease;
 }
 
-#products article:hover {
+.one-product:hover {
     transform: translateY(-5px);
 }
 
-#products video {
+video {
     width: 100%;
     aspect-ratio: 1/1;
     object-fit: cover;
@@ -24,24 +24,23 @@
     margin-bottom: 15px;
 }
 
-#products h2 {
+.product-name {
     font-size: 20px;
     margin-bottom: 10px;
     color: #12255f;
 }
 
-#products p {
+.product-description {
     margin-bottom: 10px;
     color: #444;
 }
-
-#products ul {
+.product-list{
     padding-left: 20px;
     color: #666;
     padding-bottom: 10px;
 }
 
-#products li {
+.product-features {
     margin-bottom: 5px;
 }
 
