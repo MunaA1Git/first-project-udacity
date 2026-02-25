@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    min-height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+.logo img {
+    width: 50px;
+    margin: 0 auto;
+    height: auto;
+}
+
+nav {
+    background-color: #12255f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+.navbar-list {
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 15px;
+    margin-top: 10px;
+   text-align: center;
+}
+
+.navbar-list li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar-list li a:hover {
+    text-decoration: underline;
+    color: #ffcc00;
+}
+
+@media (min-width: 768px) {
+
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 15px 40px;
+    }
+
+    .navbar-list {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+}
+@media (min-width: 1024px) {
+    .navbar-list{
+        gap: 50px
+    }
+}
+
+footer {
+    background-color: #1e2a78;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 10px;
+}
+.footer-top{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+footer ul li a{
+    color: #fff;
+}
+
+footer img {
+    width: 30px;
+    transition: transform 0.3s ease;
+
+}
+footer img:hover {
+    transform: scale(1.5);
+}
+.footer-followus li{
+    display: inline-block;
+}
+.contact ul{
+    list-style: none;
+}
+.footer-separator
+{
+    background-color: #1e2a78;
+    height: 1px;
+    border: 0;
+    background-color: #fff;
+    margin: 20px 0;
+}
+.footer-copy{
+    background-color: #1e2a78;
+        color: #fff;
+        text-align: center;
+}
+
+main{
+    flex: 1;
+    background-image:url(../images/istockphoto-1205872379-612x612.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    
+}
